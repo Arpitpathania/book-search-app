@@ -1,0 +1,43 @@
+The app is a single-page React application that allows users to view a list of books and filter them by their titles in real-time. It demonstrates the core concepts of React, such as state management, rendering lists, and conditional rendering.
+
+Core Functionality
+
+Data Handling-
+
+The app contains a dataset of books, each with a title, author, and publication year.
+
+This dataset is stored within the component as a structured array of objects.
+
+State Management -
+
+The app maintains a piece of state to track the current search input from the user.
+
+State updates occur dynamically whenever the user types in the search bar, enabling reactive behavior.
+
+Filtering Logic-
+
+The app computes a filtered list of books based on the search input.
+
+The filtering is case-insensitive and matches any part of the book title.
+
+This ensures that the displayed list always reflects the user’s search query.
+
+Rendering and UI-
+
+The user interface includes a heading, a search input field, and a dynamically generated list of book entries.
+
+Each book entry displays its title, author, and year.
+
+Conditional rendering is used to display a message if no books match the search criteria.
+
+Styling-
+
+Styling is applied externally using a CSS file.
+
+The layout is designed to be visually clean and readable, with centered content, styled input fields, and card-like presentation for each book.
+
+Interactivity-
+
+As the user types into the search field, the app automatically updates the displayed list without requiring page reloads.
+
+This is achieved through React’s reactivity and state-driven rendering.
